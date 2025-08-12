@@ -1,0 +1,417 @@
+
+main.bg{
+    background: url('../images/background.png');
+}
+.top_section_following_paralax{
+    width: 100%;
+    margin-top: 100px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.top_section_following_paralax .background{
+    width: 110%;
+    position: absolute;
+    z-index: 3;
+}
+.top_section_following_paralax .small-container{
+    padding: 120px 0;
+}
+.top_section_following_paralax .header-block{
+    padding: 50px;
+    color: #fff;
+    position: relative;
+    z-index: 5;
+    background: #0000007D;
+    width: 75%;
+}
+.top_section_following_paralax .header-block p{
+    font-size: 18px;
+    margin: 0;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+.top_section_following_paralax .header-block p::before{
+    content: '';
+    position: absolute;
+    width: 40px;
+    height: 1px;
+    background: rgb(93, 93, 99);
+    left: calc(100% + 10px);
+}
+.top_section_following_paralax .header-block h2{
+    font-size: 75px;
+    margin: 0;
+    line-height: 1;
+    padding-bottom: 30px;
+}
+.green-block{
+    background: var(--main-green);
+    color: #fff;
+    padding: 50px 0;
+}
+.green-block .container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+.green-block .main-btn{
+    color: #fff;
+}
+.green-block .main-btn:hover{
+    border-color: #fff;
+}
+.green-block .green-block h3{
+    font-size: 40px;
+    margin: 0;
+    margin-bottom: 30px;
+}
+.green-block .main-btn::before{
+    background: #fff;
+}
+.green-block .main-btn span:nth-child(1){
+    color: var(--main-green);
+}
+.contact_us_section h4{
+    font-size: 20px;
+    line-height: 1;
+    margin: 0;
+    margin-bottom: 20px;
+    color: var(--main-color);
+}
+.contact_us_section .main-text{
+    width: 55%;
+    margin-top: 36px;
+}
+.contact-us-today-block{
+    padding: 80px 20px;
+    max-width: 1520px;
+}
+.resedence_cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px 20px;
+    padding: 50px 20px;
+}
+.resedence_cards .resedence_card{
+    width: calc(25% - 20px);
+    text-align: center;
+}
+.resedence_cards .resedence_card a{
+    text-decoration: none;
+}
+.resedence_cards .resedence_card a>img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+    transition: .3s;
+}
+.resedence_cards .resedence_card a:hover>img{
+    filter: brightness( 100% ) contrast( 100% ) saturate( 0% ) blur( 0px ) hue-rotate( 0deg );
+}
+.resedence_cards .resedence_card h4{
+    font-size: 22px;
+    font-family: "Manrope-SemiBold"; 
+    line-height: 1.3em;
+}
+.resedence_cards .resedence_card .read-more{
+    font-size: 16px;
+    color: #fff;
+    text-transform: uppercase;
+    font-family: "Manrope-SemiBold"; 
+    display: inline-flex;
+    align-items: center;
+    background: var(--main-green);
+    padding: 15px 30px;
+    transition: .3s;
+    border-radius: 40px;
+}
+.resedence_cards .resedence_card .read-more:hover{
+    background: var(--main-red);
+}
+.resedence_cards .resedence_card .read-more svg{
+    width: 16px;
+    margin-left: 10px;
+    fill: #fff;
+}
+.resedence_card_section{
+    padding: 100px 0;
+}
+.resedence_cards_tabs{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+.resedence_cards_tabs .resedence_cards_tab{
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-family: "Manrope-Regular"; 
+    text-transform: uppercase;
+    color: #69727d;
+    border: 1px solid transparent;
+    text-align: center;
+}
+.resedence_cards_tabs .resedence_cards_tab:hover{
+    color: var(--main-color);
+}
+.resedence_cards_tabs .resedence_cards_tab.active{
+    border: 1px solid var(--main-red);
+    color: var(--main-red);
+}
+.faq_section_white{
+    background: #fff;
+    color: var(--main-color);
+}
+.faq_section .faqs .faq .info .plus::before, 
+.faq_section .faqs .faq .info .plus::after{
+    background: var(--main-color);
+}
+.ready_section{
+    padding: 100px 20px;
+    background: #E9CCA9;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+.ready_section .main-title{
+    width: 100%;
+    max-width: 1400px;
+}
+.ready_section .main-text{
+    width: 100%;
+    max-width: 770px;
+}
+.ready_section .main-btn{
+    border-color: var(--main-color);
+}
+.timeline_section{
+    padding: 100px 0;
+    text-align: center;
+}
+.timeline_section p,
+.timeline_section h3{
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+}
+.timeline_section h3{
+    margin-bottom: 30px;
+}
+.why_investors_choose_us{
+    background: var(--main-green);
+    color: #fff;
+}
+.breakdown_of_the_process_section{
+    background: #E9CCA9;
+}
+.info_paralax_section>.main-text{
+    text-align: center;
+}
+
+.breakdown_of_the_process_section .what_we_do_section,
+.why_investors_choose_us .what_we_do_section{
+    border: unset;
+    margin: 0 auto;
+}
+.why_investors_choose_us .what_we_do_section .main-title,
+.why_investors_choose_us .what_we_do_section .subtitle,
+.why_investors_choose_us .what_we_do_section h4,
+.why_investors_choose_us .what_we_do_section .main-text,
+.why_investors_choose_us .what_we_do_section .main-btn span{
+    color: #fff;
+}
+.what_we_do_section h4{
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+.why_investors_choose_us .what_we_do_section ul{
+    list-style: square;
+    padding-left: 15px;
+}
+.why_investors_choose_us .what_we_do_section .main-text b{
+    font-family: "Manrope-SemiBold"; 
+}
+.secure_residency_section{
+    padding-bottom: 100px;
+}
+.secure_residency_section .main-title{
+    font-family: "Manrope-Regular"; 
+    line-height: 1.2;
+}
+.secure_residency_section h4{
+    margin-bottom: 30px;
+}
+.why_investors_choose_us .what_we_do_section .col.titles-col,
+.breakdown_of_the_process_section .what_we_do_section .col.titles-col{
+    width: 45%;
+}
+.how_we_helped_section{
+    padding-top: 100px;
+    padding-bottom: 70px;
+    text-align: center;
+}
+.how_we_helped_section .main-text,
+.how_we_helped_section .main-title{
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.how_we_helped_section .main-btn{
+    margin-top: 20px;
+}
+.how_we_helped_section .main-title{
+    margin-bottom: 30px;
+}
+.how_we_helped_section .main-text{
+    margin-bottom: 20px;
+}
+.minimum_investment_section{
+     background: #E9CCA9;
+     padding: 100px 0;
+     text-align: center;
+}
+.minimum_investment_section .minimum-investment-blocks{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 70px;
+    gap: 20px;
+}
+.minimum_investment_section .minimum-investment-blocks .minimum-investment-block{
+    padding: 50px;
+    width: calc(33.3% - 20px);
+    max-width: 500px;
+    background: #fff;
+    transition: .3s;
+    position: relative;
+}
+.minimum_investment_section .minimum-investment-blocks .minimum-investment-block:hover{
+    background: #FFF0DE;
+}
+.minimum_investment_section .minimum-investment-block h4{
+    font-size: 25px;
+    margin: 20px auto;
+}
+.minimum_investment_section .minimum-investment-block .img{
+    padding: 15px;
+    background: var(--main-red);
+    display: inline-block;
+}
+.minimum_investment_section .minimum-investment-block .img svg{
+    width: 30px;
+    filter: invert(1);
+}
+.minimum_investment_section .minimum-investment-block .logo{
+    position: absolute;
+    width: 50px;
+    bottom: 15px;
+    right: 15px;
+    transition: inherit;
+    opacity: 0;
+}
+.minimum_investment_section .minimum-investment-block:hover .logo{
+    opacity: 1;
+}
+.minimum_investment_section .mid-container>.main-text{
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+.countries_section{
+    background: none;
+}
+.what_we_do_section .col.titles-col{
+    width: 60%;
+}
+@media (max-width: 1350px) {
+    .resedence_cards .resedence_card{
+        width: calc(33.3% - 20px);
+    }
+}
+@media (max-width: 1024px) {
+    .resedence_cards .resedence_card{
+        width: calc(50% - 20px);
+    }
+    .top_section_following_paralax .background{
+        height: 100%;
+        object-fit: cover;
+        transform: unset!important;
+    }
+    .top_section_following_paralax .header-block h2{
+        font-size: 40px;
+    }
+    .contact-us-today-block{
+        padding: 60px 20px;
+    }
+    .contact_us_section .main-text{
+        width: 100%;
+    }
+    .resedence_card_section,
+    .resedence_cards{
+        padding-bottom: 0;
+    }
+    .top_section_following_paralax .header-block{
+        width: 85%;
+    }
+    .why_investors_choose_us .what_we_do_section .col.titles-col, .breakdown_of_the_process_section .what_we_do_section .col.titles-col, .what_we_do_section .col.titles-col{
+        width: 100%;
+    }
+    .why_investors_choose_us .main-btn{
+        margin-top: 20px;
+    }
+    .minimum_investment_section .minimum-investment-blocks{
+        flex-direction: column;
+        align-items: center;
+    }
+    .minimum_investment_section .minimum-investment-blocks .minimum-investment-block{
+        width: 100%;
+    }
+    .big_img_info_paralax_section.info_paralax_section .small-container .info{
+        width: 100%;
+        max-width: 800px;
+    }
+    .info_paralax_section .small-container .img{
+        height: 300px;
+    }
+}
+@media (max-width: 500px) {
+    .resedence_cards .resedence_card{
+        width: 100%;
+    }
+    .what_we_do_section .direction, .what_we_do_section .col.titles-col{
+        margin-bottom: 0;
+    }
+    .ready_section .btns{
+        flex-direction: column;
+    }
+    .what_we_do_section{
+        padding: 50px 20px;
+    }
+    .big_img_info_paralax_section.info_paralax_section .small-container .img{
+        width: 95%;
+    }
+    .secure_residency_section{
+        padding-bottom: 0;
+    }
+    .minimum_investment_section .minimum-investment-blocks{
+        margin-top: 50px;
+    }
+    .minimum_investment_section{
+        padding: 70px 0;
+    }
+    .ready_section{
+        padding: 70px 20px;
+    }
+}
